@@ -1,16 +1,17 @@
 백 년 전 손가락 - 가져다 쓴 것과 이용 조건
 
-1. 연주 (rolls.js, sounds/)
+1. 연주 (rolls.js, compare.js, sounds/)
    SUPRA, Stanford University Piano Roll Archive의 표현 MIDI. Copyright 2019 Zhengshan (Kitty) Shi and Craig Stuart Sapp.
    https://github.com/pianoroll/SUPRA
    Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International(CC BY-NC-SA 4.0). https://creativecommons.org/licenses/by-nc-sa/4.0/
    고친 것: 음의 때, 길이, 세기만 뽑아 옮기고, 아래 2의 피아노 소리로 음원을 만들었다. 롤을 찍은 그림은 쓰지 않았다.
    인용: Shi, Z., Sapp, C. S., Arul, K., McBride, J., Smith, J. O. "SUPRA: Digitizing the Stanford University Piano Roll Archive." ISMIR 2019, 517-523.
-   롤 번호: vq976gr5492, ws250sr1272, jw822wm2644, zf673fy4620, zw485gh6070, tx963yw9164
+   롤 번호: vq976gr5492, ws250sr1272, jw822wm2644, zf673fy4620, zw485gh6070, tx963yw9164, vm423wb2944, wz719qg6993, hk155fw7898
+   avg-nocturne, avg-butterfly는 여러 롤의 때와 세기를 평균 내어 새로 만든 것이다. compare.js는 롤끼리 짝지어 계산한 값이다.
 2. 피아노 소리
    Salamander Grand Piano V3, Alexander Holm. CC BY 3.0. https://creativecommons.org/licenses/by/3.0/  https://github.com/sfzinstruments/SalamanderGrandPiano
    고친 것: 음 30개, 세기 4단계만 골라 반음 안에서 옮기고 섞었다. 원본 소리 파일은 들어 있지 않다.
-3. 이 페이지의 음원(sounds/)과 rolls.js는 1의 조건에 따라 CC BY-NC-SA 4.0으로 나눈다. 비영리로만 쓸 수 있다.
+3. 이 페이지의 음원(sounds/)과 rolls.js, compare.js는 1의 조건에 따라 CC BY-NC-SA 4.0으로 나눈다. 비영리로만 쓸 수 있다.
 4. 화면 글꼴 (SIL Open Font License 1.1)
    fonts/Body-*.woff2: IBM Corp.의 한글 글꼴에서 쓰는 글자만 남기고 이름을 바꾼 것
    Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
