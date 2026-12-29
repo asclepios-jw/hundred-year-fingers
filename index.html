@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>백 년 전 손가락</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>백 년 전 손가락</h1><p id="who"></p><p id="what"></p></header>
+<section id="stage"><canvas id="roll" role="img" aria-label="흘러내리는 종이 롤과 건반"></canvas></section>
+<section id="ctl"><button type="button" id="play">연주 듣기</button><input id="seek" type="range" min="0" max="1000" value="0" aria-label="연주 위치"><span id="time"></span>
+  <div id="rate" role="group" aria-label="빠르기"><button type="button" data-r="0.5">절반 빠르기</button><button type="button" data-r="1" aria-pressed="true">제 빠르기</button></div></section>
+<main>
+  <section><h2>누구의 손을 들어 볼까요</h2><div id="list"></div></section>
+  <section id="how"><h2>종이가 어떻게 연주를 기억하나요</h2>
+    <p>웰테 미뇽이라는 자동 피아노는 연주자가 건반을 누른 때와 세기, 페달을 종이에 구멍으로 남겼습니다. 그 종이를 다시 걸면 피아노가 저절로 쳤습니다. 1905년 무렵부터 이름난 작곡가들이 이 기계 앞에 앉았습니다.</p>
+    <p>누른 때는 구멍의 자리 그대로입니다. 세기와 페달은 스탠퍼드 대학교 연구팀이 종이 가장자리의 구멍을 풀어 계산한 것이고, 소리는 요즘 피아노를 녹음한 것입니다. 그래서 손가락의 때는 믿을 만하지만 음색과 섬세한 세기까지 그대로라고 할 수는 없습니다. 종이가 도는 빠르기가 원래와 조금 다를 수도 있습니다.</p>
+    <p>연주: <a href="https://supra.stanford.edu">SUPRA</a>, Stanford University Piano Roll Archive. © 2019 Zhengshan (Kitty) Shi, Craig Stuart Sapp. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ko">CC BY-NC-SA 4.0</a>. 피아노 소리: Salamander Grand Piano V3, Alexander Holm, <a href="https://creativecommons.org/licenses/by/3.0/deed.ko">CC BY 3.0</a>. 이 페이지의 음원도 CC BY-NC-SA 4.0으로 나눕니다.</p></section>
+</main>
+<script src="rolls.js"></script><script src="app.js"></script>
+</body>
+</html>
